@@ -1,0 +1,12 @@
+# Merge only this table into the user-level Codex config after adjusting all paths.
+# This server starts disabled. Enable it later from Settings > MCP servers.
+[mcp_servers.deepseek]
+command = 'C:\Tools\codex-deepseek-mcp\.venv\Scripts\python.exe'
+args = ["-I", "-B", "-X", "utf8", 'C:\Tools\codex-deepseek-mcp\server.py']
+cwd = 'C:\Tools\codex-deepseek-mcp'
+enabled = false
+default_tools_approval_mode = "prompt"
+startup_timeout_sec = 20
+tool_timeout_sec = 220
+required = true
+startup_readiness = "catalog"

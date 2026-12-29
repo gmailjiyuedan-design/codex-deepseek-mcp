@@ -1,0 +1,22 @@
+# 复制为 policy.toml 后再编辑。请勿在此处填写 API 密钥。
+# 使用非负的人民币金额。费用按高峰单价保守估算，按北京时间每日结算。
+[limits]
+daily_cny = 10.0
+task_cny = 3.0
+max_file_kib = 512
+max_snapshot_kib = 4096
+max_files = 160
+# 仅复用同一进程内完全一致的只读分析结果，设为 0 可禁用缓存。
+cache_seconds = 300
+
+# 每百万 token 的人民币单价。依次为未命中输入、缓存命中输入、输出。
+[prices]
+deepseek-flash = [2.0, 0.04, 8.0]
+deepseek-v4-pro = [9.0, 0.30, 27.0]
+
+# 仅授权可发往 DeepSeek 的本地项目或子目录。别名可用英文字母、数字、下划线和横线。
+# 取消下方示例中项目表和 root 的注释并换成自己的路径，建议只开放必要的源码目录。
+[projects]
+# [projects.demo]
+# root = 'D:\projects\demo'
+# exclude = ["clients/", "private_*.py", "notes/*.md"]
